@@ -1,15 +1,9 @@
-<table>
-  <tr>
-    <td width="160" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/GelidonyaTeam/.github/main/images/IMG_2023.jpeg" alt="Gelidonya Team" width="140" />
-    </td>
-    <td valign="middle">
-      <h1>Gelidonya Team</h1>
-      <p>Multidisciplinary Autonomous &amp; Defense Systems Engineering Team</p>
-      <img src="https://komarev.com/ghpvc/?username=GelidonyaTeam&style=flat-square&color=0e75b6" alt="Profile Views" />
-    </td>
-  </tr>
-</table>
+<img align="left" src="https://raw.githubusercontent.com/GelidonyaTeam/.github/main/images/IMG_2023.jpeg" alt="Gelidonya Team" width="130" />
+
+### Gelidonya Team
+Multidisciplinary Autonomous &amp; Defense Systems Engineering Team
+
+![Profile Views](https://komarev.com/ghpvc/?username=GelidonyaTeam&style=flat-square&color=0e75b6)
 
 ---
 
