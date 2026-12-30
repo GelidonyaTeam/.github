@@ -1,12 +1,15 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/GelidonyaTeam/.github/main/images/IMG_2023.jpeg" alt="Gelidonya Team" width="85%" />
-
-# Gelidonya Team
-
-![Profile Views](https://komarev.com/ghpvc/?username=GelidonyaTeam&style=flat-square&color=0e75b6)
-
-</div>
+<table>
+  <tr>
+    <td width="160" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/GelidonyaTeam/.github/main/images/IMG_2023.jpeg" alt="Gelidonya Team" width="140" />
+    </td>
+    <td valign="middle">
+      <h1>Gelidonya Team</h1>
+      <p>Multidisciplinary Autonomous &amp; Defense Systems Engineering Team</p>
+      <img src="https://komarev.com/ghpvc/?username=GelidonyaTeam&style=flat-square&color=0e75b6" alt="Profile Views" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -16,11 +19,14 @@
 
 ### Focus Areas
 
-* **Unmanned Surface Vehicles (USV):** Autonomous navigation, maritime robotics, and control systems.
-* **Air Defense Systems (ADS):** Target detection, tracking, and real-time interception architectures.
-* **Swarm UAVs:** Distributed coordination, flight control, and multi-agent autonomy.
+| Domain | Description |
+| :--- | :--- |
+| **Unmanned Surface Vehicles (USV)** | Autonomous navigation, maritime robotics, and control systems. |
+| **Air Defense Systems (ADS)** | Target detection, tracking, and real-time interception architectures. |
+| **Swarm UAVs** | Distributed coordination, flight control, and multi-agent autonomy. |
+
+<br />
 
 <div align="center">
-  <br />
-  <p><sub>© Gelidonya Team — Autonomous &amp; Defense Systems Engineering</sub></p>
+  <sub>© Gelidonya Team — Autonomous &amp; Defense Systems Engineering</sub>
 </div>
